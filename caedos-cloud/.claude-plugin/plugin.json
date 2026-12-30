@@ -1,0 +1,24 @@
+{
+  "name": "caedos-cloud",
+  "displayName": "Caedos Cloud",
+  "version": "1.0.0",
+  "description": "Monitor a web page, get price alerts, watch for outages or track numbers over time. Ask Claude once, and the job keeps running in your Caedos Cloud workspace after the chat ends. Needs a paid Caedos Cloud plan.",
+  "author": {
+    "name": "Caedos",
+    "url": "https://caedos.com"
+  },
+  "homepage": "https://caedos.com/cloud",
+  "documentationUrl": "https://caedos.com/cloud/connect",
+  "privacyPolicyUrl": "https://caedos.com/legal/cloud-privacy",
+  "termsOfServiceUrl": "https://caedos.com/legal/cloud-terms",
+  "repository": "https://github.com/caedos-os/caedos-plugins",
+  "license": "Elastic-2.0",
+  "keywords": [
+    "monitoring",
+    "web page monitor",
+    "price alerts",
+    "outage alerts",
+    "recurring jobs"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

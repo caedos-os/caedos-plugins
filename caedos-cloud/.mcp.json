@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "caedos-cloud": {
+      "type": "http",
+      "url": "https://mcp.caedos.cloud/mcp"
+    }
+  }
+}
