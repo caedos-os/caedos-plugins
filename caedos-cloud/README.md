@@ -37,7 +37,7 @@ There's also a free version of Caedos for your own computer. The computer has to
 3. Sign in with your email. If you're new, you choose the plan here. Then click **Allow**.
 4. Start a new chat and say what you want.
 
-Claude calls each job a synth, which is short for the small program it writes. You can see, pause or stop your jobs at [app.caedos.cloud](https://app.caedos.cloud).
+Claude calls each job a synth: the small program it writes to do it. You can see, pause or stop your jobs at [app.caedos.cloud](https://app.caedos.cloud).
 
 ## What it sends
 
