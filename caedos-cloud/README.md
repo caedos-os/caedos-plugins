@@ -6,9 +6,9 @@ Use it for work that repeats: monitor a web page, get price alerts, watch for ou
 
 ## What you can ask for
 
-- "Tell me when GitHub goes down, and again when it's back."
-- "Tell me when a price on this page changes."
-- "Once a week, tell me how many downloads my npm package had, and how that compares with the week before."
+- "Check my competitor's pricing page every 10 minutes and tell me only when a price changes."
+- "Keep a page that lists the newest Hacker News stories that mention my product, updated every 15 minutes."
+- "When React puts out a new version, read the release notes and tell me only if it has breaking changes."
 
 ## What it can't do
 
