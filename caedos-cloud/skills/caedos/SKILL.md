@@ -51,7 +51,7 @@ Work where each run needs you yourself, such as open-ended research across the w
 
 ## How to install it
 
-1. Call `caedos_docs` first: the handbook and the live catalog say how a synth is written. `caedos_devices` lists the channels a synth can send through. `synth_ps` shows what already runs; if something already covers the wish, say so instead of adding another.
+1. Call `caedos_docs` first: the handbook and the live catalog say how a synth is written. `caedos_devices` lists what the person has connected: the tools and accounts a synth can read and use, and the channels it can send through. If the wish names something you can't see yourself, such as a file or an account, look there before you say it can't be reached. `synth_ps` shows what already runs; if something already covers the wish, say so instead of adding another.
 2. Write the synth from the wish. Don't interview: ask only for what you can't work out yourself. Never take a secret (a key, a webhook URL) in chat: name it, and send the person to the control room to paste it.
 3. `synth_validate` → `synth_shadow` → `synth_deploy` (it deploys leashed) → `synth_run` → `synth_traces`. Fix it from the traces.
 4. Tell the person, briefly: what it does, how often, how it reaches them, and that what it sends waits for their OK until they Allow it, in the control room or from the link Caedos sends them. Allow is theirs: there's no tool for it, so don't look for a way round.
