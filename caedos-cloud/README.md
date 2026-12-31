@@ -33,7 +33,7 @@ There's also a free version of Caedos for your own computer. The computer has to
 ## Set it up
 
 1. Add this plugin.
-2. Open the plugin's page. Under **Connectors**, connect Caedos Cloud.
+2. Click **Finish setup**, then connect **caedos-cloud**. If Claude asks you to add it first, click **Add…**, **Continue** and **Add**.
 3. Sign in with your email. If you're new, you choose the plan here. Then click **Allow**.
 4. Start a new chat and say what you want.
 

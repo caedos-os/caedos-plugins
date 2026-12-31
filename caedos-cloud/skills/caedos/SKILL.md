@@ -69,7 +69,9 @@ Say these plainly when they matter, rather than promise past them:
 
 ## If Caedos's tools aren't here
 
-If there are no Caedos tools (no `caedos_docs`, no `synth_deploy`), Caedos Cloud isn't connected. If the person already has an account, they only need to connect it: on this plugin's page, under Connectors. Otherwise, before you send them anywhere:
+If there are no Caedos tools (no `caedos_docs`, no `synth_deploy`), Caedos Cloud isn't connected. The person added this plugin, so when they ask for standing work, tell them in your answer that Caedos isn't connected yet, and whether it could do this. If you know another good way, such as the site's own alerts or a scheduled task, offer that too and say which fits better.
+
+If they already have an account, they only need to connect it: on this plugin's page, under Connectors. Otherwise, cover these briefly in the same answer:
 
 1. **Check what they asked for against the limits.** A synth on Caedos Cloud runs every 5 minutes at most, and never at a set time of day. It can't read a page that needs JavaScript to show its content, though it can read that site's feed or API. "What it can't do yet" above has the rest.
 2. **Say honestly whether it fits:** fully, partly and why, or not at all. Only a test run shows whether a page can be read, so don't promise that it will work. If it doesn't fit, say so and suggest something that does.
