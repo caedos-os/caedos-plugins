@@ -44,7 +44,7 @@ Claude calls each job a synth: the small program it writes to do it. You can see
 - The plugin is instructions for Claude and one address. It runs nothing on your computer and stores nothing.
 - Once you connect it, Claude sends the jobs you ask for to your workspace, through mcp.caedos.cloud, and reads back what they did.
 - Your workspace keeps your jobs, what they read and a record of each run.
-- A job that asks an AI model sends it what it needs to judge. That goes to Anthropic, or to the provider whose key you add.
+- In some jobs, another AI model writes the result. When a job needs something judged or summarised, Caedos sends the job's instructions and what it read to an AI model outside your chat, and that model writes the answer you get. It's a Claude model run by Anthropic or, if you add your own key, a model run by Anthropic, OpenAI or xAI. Caedos can also use that model to repair a job.
 
 [Privacy](https://caedos.com/legal/cloud-privacy) · [Terms](https://caedos.com/legal/cloud-terms)
 

@@ -1,7 +1,7 @@
 {
   "name": "caedos-cloud",
   "displayName": "Caedos Cloud",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Monitor a web page, get price alerts, watch for outages or track numbers over time. Ask Claude once, and the job keeps running after the chat ends. Needs a paid Caedos Cloud plan.",
   "author": {
     "name": "Caedos",
